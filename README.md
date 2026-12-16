@@ -14,7 +14,7 @@ MySQL • Prisma • Docker • Linux • Git
 
 🏋️ **[FitWise](https://github.com/ROIBUB/FitWise)** – AI-powered fitness platform | [Live Demo](https://fitwise.purplepebble-79d3636f.belgiumcentral.azurecontainerapps.io)
 
-🔍 Information Retrieval Engine
+🔍 **[Information Retrieval Engine](https://github.com/ROIBUB/ir-final-project-2026)**
 
 🛒 **[SuperLee](https://github.com/ROIBUB/SuperLee)** – Full-Stack Retail Management System | [Live Demo](https://superlee.purplepebble-79d3636f.belgiumcentral.azurecontainerapps.io)
 
