@@ -16,7 +16,8 @@ MySQL • Prisma • Docker • Linux • Git
 
 🔍 Information Retrieval Engine
 
-🚚 Logistics Management System
+🛒 **[SuperLee](https://github.com/ROIBUB/SuperLee)** – Full-Stack Retail Management System | [Live Demo](https://superlee.purplepebble-79d3636f.belgiumcentral.azurecontainerapps.io)
+
 
 🧩 Maze Solver
 
