@@ -12,7 +12,7 @@ MySQL • Prisma • Docker • Linux • Git
 
 ## 🚀 Featured Projects
 
-🏋️ FitWise – AI-powered fitness platform
+🏋️ **[FitWise](https://github.com/ROIBUB/FitWise)** – AI-powered fitness platform | [Live Demo](https://fitwise.purplepebble-79d3636f.belgiumcentral.azurecontainerapps.io)
 
 🔍 Information Retrieval Engine
 
